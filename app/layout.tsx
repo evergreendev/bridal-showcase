@@ -16,11 +16,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "49th Annual Bridal Showcase",
+  title: "2027 — 50th Annual Bridal Showcase",
   description:
-    "Black Hills Bridal Showcase in Rapid City, SD — meet photographers, florists, DJs, venues, planners, beauty pros and more. Get tickets, fashion show times, prizes, dates, and details for the 49th Annual Bridal Showcase at the Best Western Ramkota.",
+    "Join the 2027 Black Hills Bridal Showcase in Rapid City, SD on Saturday, January 9, from 10 AM to 3 PM. Meet wedding professionals at the 50th Annual Bridal Showcase at the Best Western Ramkota.",
   keywords: [
-    "49th Annual Bridal Showcase",
+    "50th Annual Bridal Showcase",
+    "2027 Bridal Showcase",
     "Black Hills bridal showcase",
     "Black Hills bridal show",
     "Rapid City bridal showcase",
@@ -32,9 +33,9 @@ export const metadata: Metadata = {
     "black hills bridal show case"
   ],
   openGraph: {
-    title: "49th Annual Bridal Showcase | Rapid City, Black Hills",
+    title: "2027 — 50th Annual Bridal Showcase | Rapid City, Black Hills",
     description:
-      "Plan to attend the 49th Annual Bridal Showcase — meet top wedding professionals in the Black Hills. Tickets, fashion show times, prizes, and details.",
+      "Attend the 50th Annual Bridal Showcase on Saturday, January 9, 2027, from 10 AM to 3 PM at the Best Western Ramkota in Rapid City. Meet wedding professionals, enjoy fashion shows, and win prizes.",
   },
 };
 
@@ -61,7 +62,7 @@ export default function RootLayout({
               <a href="#dates" className="hover:text-pink-700">Dates</a>
               <a href="#fashion" className="hover:text-pink-700">Vendors & Prizes</a>
               <a href="#sponsors" className="hover:text-pink-700">Sponsors</a>
-              <a href="https://www.eventbrite.com/e/1762416438009?aff=oddtdtcreator" className="hover:text-pink-700">Buy Tickets</a>
+              <a href="https://www.eventbrite.com/e/2002458381925?aff=oddtdtcreator" className="hover:text-pink-700">Buy Tickets</a>
             </nav>
           </div>
         </header>
@@ -69,14 +70,14 @@ export default function RootLayout({
         <footer className="mt-20 border-t border-pink-200 bg-white">
           <div className="max-w-6xl mx-auto px-4 py-8 text-sm text-zinc-600 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <Image src="/logo.jpg" alt="Bridal Showcase" width={120} height={45} className="object-contain" />
-              <span>© {new Date().getFullYear()} Bridal Showcase</span>
+              <Image src="/images/banner-2027.png" alt="2027 — 50th Annual Bridal Showcase" width={120} height={60} className="object-contain" />
+              <span>© 2027 Bridal Showcase</span>
             </div>
             <div className="flex gap-6">
               <Link className="hover:text-pink-700" href="#dates">Dates</Link>
               <Link className="hover:text-pink-700" href="#fashion">Vendors & Prizes</Link>
               <Link className="hover:text-pink-700" href="#sponsors">Sponsors</Link>
-              <Link className="hover:text-pink-700" href="https://www.eventbrite.com/e/1762416438009?aff=oddtdtcreator">Tickets</Link>
+              <Link className="hover:text-pink-700" href="https://www.eventbrite.com/e/2002458381925?aff=oddtdtcreator">Tickets</Link>
             </div>
           </div>
         </footer>

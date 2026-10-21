@@ -1,5 +1,6 @@
 "use client"
 import Image from "next/image";
+import banner from "../public/images/banner-2027.png";
 import img4064 from "../public/images/IMG_4064.jpg";
 import img4074 from "../public/images/IMG_4074.jpg";
 import img4140 from "../public/images/IMG_4140.jpg";
@@ -12,7 +13,7 @@ import img7975 from "../public/images/IMG_7975.jpg";
 import crowd from "../public/images/crowd.jpg";
 import sponsorsData from "../data/sponsors.json";
 
-const TICKET_URL = "https://www.eventbrite.com/e/1762416438009?aff=oddtdtcreator";
+const TICKET_URL = "https://www.eventbrite.com/e/2002458381925?aff=oddtdtcreator";
 
 export default function Home() {
     const gallery = [
@@ -29,16 +30,15 @@ export default function Home() {
 
     return (
         <div>
-            {/* Hero with full-size logo */}
+            {/* Hero with event banner */}
             <section className="relative overflow-hidden bg-gradient-to-b from-white to-pink-100">
                 <div
-                    className="max-w-6xl mx-auto px-4 py-24 sm:py-12 flex flex-col items-center justify-center text-center">
-                    <h1 className="sr-only">49th Annual Bridal Showcase</h1>
+                    className="max-w-6xl mx-auto px-4 py-8 sm:py-12 flex flex-col items-center justify-center text-center">
+                    <h1 className="sr-only">2027 — 50th Annual Bridal Showcase</h1>
                     <Image
-                        src="/logo.jpg"
-                        alt="49th Annual Bridal Showcase logo"
-                        width={1200}
-                        height={500}
+                        src={banner}
+                        alt="50th Annual Bridal Showcase at Ramkota Hotel and Conference Center, Saturday, January 9, 2027, 10 AM to 3 PM"
+                        sizes="(max-width: 1152px) 100vw, 1024px"
                         className="w-full max-w-5xl h-auto object-contain"
                         priority
                     />
@@ -64,9 +64,9 @@ export default function Home() {
                            className="w-full h-auto lg:max-w-md mx-auto rounded-2xl shadow ring-1 ring-pink-200 bg-pink-50"
                            priority/>
                     <div>
-                        <h2 className="text-3xl font-semibold text-pink-800">49th Annual Bridal Showcase — Overview</h2>
+                        <h2 className="text-3xl font-semibold text-pink-800">50th Annual Bridal Showcase — Overview</h2>
                         <div className="mt-4 space-y-4 text-zinc-700 max-w-prose">
-                            <p>The 2026 Bridal Showcase in Rapid City gives brides-to-be and grooms the opportunity to
+                            <p>The 2027 Bridal Showcase in Rapid City gives brides-to-be and grooms the opportunity to
                                 meet the professionals who help make their event memorable. This annual event features
                                 photographers, florists, DJs, hotel and reception facility coordinators, jewelry
                                 professionals, wedding planners and officiants, beauty and makeup experts, and more.</p>
@@ -76,8 +76,8 @@ export default function Home() {
                         </div>
                         <div className="mt-8">
                             <h3 className="text-xl font-semibold text-pink-800">Event Date & Location</h3>
-                            <p className="mt-2 text-zinc-700">Plan to attend the <strong>49th Annual Bridal
-                                Showcase</strong> on <strong>Saturday, January 3, 2026</strong>, at the <strong>Best
+                            <p className="mt-2 text-zinc-700">Plan to attend the <strong>50th Annual Bridal
+                                Showcase</strong> on <strong>Saturday, January 9, 2027, from 10:00 AM to 3:00 PM</strong>, at the <strong>Best
                                 Western Ramkota Hotel and Conference Center</strong> in Rapid City, SD.</p>
                             <a href={TICKET_URL} target="_blank" rel="noopener noreferrer"
                                className="mt-4 inline-block px-5 py-2.5 rounded-full bg-pink-600 text-white font-medium hover:bg-pink-700">Get
@@ -171,7 +171,7 @@ export default function Home() {
                             <video
                                 className="w-full h-full"
                                 controls
-                                poster="/logo.jpg"
+                                poster="/images/banner-2027.png"
                             >
                                 <source src="/media/bridal-showcase-2024.mp4" type="video/mp4"/>
                                 Your browser does not support the video tag.
