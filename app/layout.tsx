@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "2027 — 50th Annual Bridal Showcase | Rapid City, Black Hills",
     description:
-      "Attend the 50th Annual Bridal Showcase on Saturday, January 9, 2027, from 10 AM to 3 PM at the Best Western Ramkota in Rapid City. Meet wedding professionals, enjoy fashion shows, and win prizes.",
+      "Attend the 50th Annual Bridal Showcase on Saturday, January 9, 2027, from 10 AM to 3 PM at the Best Western Ramkota in Rapid City. Meet wedding professionals, enjoy a fashion show, and win prizes.",
   },
 };
 
@@ -61,7 +61,7 @@ export default function RootLayout({
             <nav aria-label="Primary" className="hidden sm:flex gap-6 text-sm font-medium">
               <a href="#dates" className="hover:text-pink-700">Dates</a>
               <a href="#fashion" className="hover:text-pink-700">Vendors & Prizes</a>
-              <a href="#sponsors" className="hover:text-pink-700">Sponsors</a>
+              <a href="#sponsors" className="hover:text-pink-700">Previous Sponsors</a>
               <a href="https://www.eventbrite.com/e/2002458381925?aff=oddtdtcreator" className="hover:text-pink-700">Buy Tickets</a>
             </nav>
           </div>
@@ -76,7 +76,7 @@ export default function RootLayout({
             <div className="flex gap-6">
               <Link className="hover:text-pink-700" href="#dates">Dates</Link>
               <Link className="hover:text-pink-700" href="#fashion">Vendors & Prizes</Link>
-              <Link className="hover:text-pink-700" href="#sponsors">Sponsors</Link>
+              <Link className="hover:text-pink-700" href="#sponsors">Previous Sponsors</Link>
               <Link className="hover:text-pink-700" href="https://www.eventbrite.com/e/2002458381925?aff=oddtdtcreator">Tickets</Link>
             </div>
           </div>

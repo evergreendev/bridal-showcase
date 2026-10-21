@@ -93,30 +93,15 @@ export default function Home() {
                     <div>
                         <h2 className="text-3xl font-semibold text-pink-800">Ticket Prices:</h2>
                         <div className="mt-4 text-zinc-700 max-w-prose space-y-3 md:space-y-4 leading-relaxed">
-                            <p className="font-bold">General Admission ticket <strong>$5.00</strong></p>
-                            <p>(Attendees 16 yrs of age and older will need a ticket)</p>
-
                             <div>
-                                <p className="font-bold">Upgraded-ticket <strong>$8.00</strong> includes general
-                                    admission and a drink ticket
-                                </p>
-                                <p>*Great Value, online only, Limited Availability!</p>
+                                <p className="font-bold">General Admission Tickets</p>
+                                <p>Includes one Admission Ticket: <strong>$5.00 per person</strong></p>
+                                <p>(Attendees under 16 are free)</p>
                             </div>
-
-                            <p>VIP Admission ticket <strong>$14.00</strong></p>
-
-                            <p>Includes one admission ticket, one drink ticket and one reserved seating card for front
-                                row at the 1:00 PM Runway Fashion Show.</p>
-
-                            <p>(VIP tickets are limited to the first 50 ticket holders)</p>
-
-                            <p>First 30 Bride and Groom to register and purchase any online tickets will be given a
-                                Bride and Groom Luggage Tag Set at the door day of show.</p>
-
-                            <p>Tickets available at the door <strong>$7.50</strong> (Cash or Check Only)</p>
-
-                            <p>First 75 Brides in the door day of show receive a Rhinestone/Pearl or Glitter Bridal
-                                Sash</p>
+                            <div>
+                                <p className="font-bold">Tickets Available at the Door the Day of Event</p>
+                                <p><strong>$7.50 per person</strong></p>
+                            </div>
                         </div>
                         <a href={TICKET_URL} target="_blank" rel="noopener noreferrer"
                            className="mt-6 inline-block px-6 py-3 rounded-full bg-pink-600 text-white font-medium shadow hover:bg-pink-700">Get
@@ -135,7 +120,7 @@ export default function Home() {
                     <div>
                         <h2 className="text-3xl font-semibold text-pink-800">Highlights: Fashion Show & Prizes</h2>
                         <div className="mt-4 space-y-4 text-zinc-700 max-w-prose">
-                            <p><strong>Fashion Show at 1:00 PM and 3:00 PM</strong> — Be inspired by the latest bridal attire
+                            <p><strong>Fashion Show</strong> — Be inspired by the latest bridal attire
                                 as it takes the runway.</p>
                             <div>
                                 <p className="font-semibold text-pink-800">Prizes & Giveaways</p>
@@ -185,7 +170,7 @@ export default function Home() {
             {/* Sponsors */}
             <section id="sponsors" className="scroll-mt-24 bg-pink-50/50">
                 <div className="max-w-6xl mx-auto px-4 py-16">
-                    <h2 className="text-3xl font-semibold text-pink-800 text-center mb-12">Sponsors</h2>
+                    <h2 className="text-3xl font-semibold text-pink-800 text-center mb-12">Previous Sponsors</h2>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                         {sponsorsData.map((sponsor, index) => (
                             <div key={index} className="bg-white p-6 rounded-xl shadow-sm border border-pink-100 flex items-center justify-center text-center hover:shadow-md transition-shadow">
