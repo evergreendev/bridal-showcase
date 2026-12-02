@@ -11,7 +11,7 @@ import img7972 from "../public/images/IMG_7972.jpg";
 import img7973 from "../public/images/IMG_7973.jpg";
 import img7975 from "../public/images/IMG_7975.jpg";
 import crowd from "../public/images/crowd.jpg";
-import sponsorsData from "../data/sponsors.json";
+import sponsorsData from "../data/sponsors-2027.json";
 
 const TICKET_URL = "https://www.eventbrite.com/e/2002458381925?aff=oddtdtcreator";
 
@@ -56,7 +56,7 @@ export default function Home() {
 
 
             {/* Overview & Dates (combined) */}
-            <section id="dates" className="scroll-mt-24 bg-white">
+            <section className="scroll-mt-24 bg-white">
                 <Image src={crowd} alt="Crowd enjoying the Bridal Showcase"
                        className="h-auto mx-auto"/>
                 <div className="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
@@ -65,7 +65,7 @@ export default function Home() {
                            priority/>
                     <div>
                         <h2 className="text-3xl font-semibold text-pink-800">50th Annual Bridal Showcase — Overview</h2>
-                        <div className="mt-4 space-y-4 text-zinc-700 max-w-prose">
+                        <div id="dates" className="mt-4 space-y-4 text-zinc-700 max-w-prose">
                             <p>The 2027 Bridal Showcase in Rapid City gives brides-to-be and grooms the opportunity to
                                 meet the professionals who help make their event memorable. This annual event features
                                 photographers, florists, DJs, hotel and reception facility coordinators, jewelry
@@ -102,6 +102,10 @@ export default function Home() {
                                 <p className="font-bold">Tickets Available at the Door the Day of Event</p>
                                 <p><strong>$7.50 per person</strong></p>
                             </div>
+                        </div>
+                        <div className="mt-6 rounded-xl border border-pink-200 bg-white p-5">
+                            <h3 className="text-xl font-semibold text-pink-800">A little extra sparkle for early arrivals</h3>
+                            <p className="mt-2 text-zinc-700">The <strong>first 75 brides in the door</strong> will receive a <strong>rhinestone or glitter sash</strong>.</p>
                         </div>
                         <a href={TICKET_URL} target="_blank" rel="noopener noreferrer"
                            className="mt-6 inline-block px-6 py-3 rounded-full bg-pink-600 text-white font-medium shadow hover:bg-pink-700">Get
@@ -170,7 +174,7 @@ export default function Home() {
             {/* Sponsors */}
             <section id="sponsors" className="scroll-mt-24 bg-pink-50/50">
                 <div className="max-w-6xl mx-auto px-4 py-16">
-                    <h2 className="text-3xl font-semibold text-pink-800 text-center mb-12">Previous Sponsors</h2>
+                    <h2 className="text-3xl font-semibold text-pink-800 text-center mb-12">2027 Sponsors</h2>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                         {sponsorsData.map((sponsor, index) => (
                             <div key={index} className="bg-white p-6 rounded-xl shadow-sm border border-pink-100 flex items-center justify-center text-center hover:shadow-md transition-shadow">
